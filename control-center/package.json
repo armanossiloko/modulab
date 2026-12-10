@@ -14,12 +14,12 @@
   "private": true,
   "packageManager": "npm@12.0.2",
   "dependencies": {
-    "@angular/common": "^21.2.0",
-    "@angular/compiler": "^21.2.0",
-    "@angular/core": "^21.2.0",
-    "@angular/forms": "^21.2.0",
-    "@angular/platform-browser": "^21.2.0",
-    "@angular/router": "^21.2.0",
+    "@angular/common": "^21.2.27",
+    "@angular/compiler": "^21.2.27",
+    "@angular/core": "^21.2.27",
+    "@angular/forms": "^21.2.27",
+    "@angular/platform-browser": "^21.2.27",
+    "@angular/router": "^21.2.27",
     "angular-gridster2": "^21.0.1",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0"
@@ -27,7 +27,7 @@
   "devDependencies": {
     "@angular/build": "^21.2.23",
     "@angular/cli": "^21.2.23",
-    "@angular/compiler-cli": "^21.2.0",
+    "@angular/compiler-cli": "^21.2.27",
     "@hey-api/client-fetch": "^0.13.1",
     "@hey-api/openapi-ts": "^0.99.0",
     "jsdom": "^27.4.0",
